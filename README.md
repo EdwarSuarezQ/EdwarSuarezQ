@@ -99,7 +99,7 @@ const EdwarSuarez = {
 ## 💼 Experiencia
 
 ### Desarrollador Full Stack (Prácticas) — CRV Software Solutions
-*Marzo – Agosto 2025 · Buenaventura, Colombia*
+*Febrero – Agosto 2025 · Buenaventura, Colombia*
 
 Equipo de desarrollo con historias de usuario, ramas por funcionalidad y paso a QA. Trabajé en tres productos de la empresa (repositorios privados):
 
