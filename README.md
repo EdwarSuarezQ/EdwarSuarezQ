@@ -103,7 +103,7 @@ const EdwarSuarez = {
 
 Equipo de desarrollo con historias de usuario, ramas por funcionalidad y paso a QA. Trabajé en tres productos de la empresa (repositorios privados):
 
-- **🏥 Plataforma de citas médicas** · NestJS · Sequelize · PostgreSQL · Angular 19
+- **🏥 Plataforma de citas médicas** · NestJS · TypeScript · Sequelize · PostgreSQL · Angular 19
   - Backend: creación de especialistas y usuarios de tipo especialista, validación de datos y asignación de una o varias especialidades por especialista.
   - Seguridad: guards de autorización y DTOs con `class-validator`; validación de documento y teléfono únicos por usuario.
   - Citas: consulta del detalle de una cita y búsqueda de paciente por ID.
@@ -116,6 +116,7 @@ Equipo de desarrollo con historias de usuario, ramas por funcionalidad y paso a 
 
 <p>
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular"/>
   <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white" alt="Sequelize"/>
