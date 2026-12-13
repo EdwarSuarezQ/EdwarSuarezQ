@@ -19,7 +19,7 @@
 
 ## 👨‍💻 Sobre mí
 
-Soy **Desarrollador Full Stack JR** y estudiante de **Ingeniería de Sistemas**. Hice mis prácticas profesionales en **CRV Software Solutions** (marzo – agosto 2025), donde trabajé en productos reales con **NestJS, Angular y PostgreSQL**; el código es privado por políticas de la empresa. En mis proyectos personales trabajo con **JavaScript/TypeScript** (React, Node.js, Express) y **Java** (Spring Boot). Me gusta construir soluciones que resuelvan problemas concretos.
+Soy **Desarrollador Full Stack JR** y estudiante de **Ingeniería de Sistemas**. Hice mis prácticas profesionales en **CRV Software Solutions** (febrero – agosto 2025), donde trabajé en productos reales con **NestJS, Angular y PostgreSQL**; el código es privado por políticas de la empresa. En mis proyectos personales trabajo con **JavaScript/TypeScript** (React, Node.js, Express) y **Java** (Spring Boot). Me gusta construir soluciones que resuelvan problemas concretos.
 
 ```ts
 const EdwarSuarez = {
